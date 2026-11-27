@@ -1,0 +1,115 @@
+{
+  "intro-chair-comparison": {
+    "label": "Carry and place a chair",
+    "layout": "four-way",
+    "views": [
+      {
+        "label": "Human",
+        "src": "source-human-media/omomo/sub15_woodchair_047.mp4?v=dd7a3f7910",
+        "poster": "assets/source-humans/sub15_woodchair_047-454ce8c120.jpg",
+        "sublabel": "Demonstration"
+      },
+      {
+        "label": "HOI-Retarget",
+        "src": "intro-media/chair.mp4?v=be4d8e70e9",
+        "poster": "intro-media/chair.jpg",
+        "sublabel": "Kinematic replay"
+      },
+      {
+        "label": "SPIDER",
+        "src": "intro-media/chair-spider.mp4?v=7b08bf894a",
+        "poster": "intro-media/chair-spider.jpg?v=7b08bf894a",
+        "outcome": "failure",
+        "sublabel": "Physics execution"
+      },
+      {
+        "label": "HuMoTAR",
+        "src": "dynamics-showcase-media/omomo/sub15_woodchair_047.mp4",
+        "poster": "assets/showcase/sub15_woodchair_047.jpg",
+        "outcome": "success",
+        "sublabel": "Physics execution"
+      }
+    ],
+    "caption": "Fig. 1. Chair carrying and placement: kinematic reference and simulated executions."
+  },
+  "intro-stand-comparison": {
+    "label": "Lift, carry and place a clothes stand",
+    "layout": "four-way",
+    "views": [
+      {
+        "label": "Human",
+        "src": "source-human-media/omomo/sub10_clothesstand_002.mp4?v=7d7b8e30aa",
+        "poster": "assets/source-humans/sub10_clothesstand_002-4fbe6f93d1.jpg",
+        "sublabel": "Demonstration"
+      },
+      {
+        "label": "HOI-Retarget",
+        "src": "intro-media/stand-kinematic.mp4",
+        "poster": "intro-media/stand-kinematic.jpg",
+        "sublabel": "Kinematic replay"
+      },
+      {
+        "label": "SPIDER",
+        "src": "intro-media/spider.mp4?v=62831f7717",
+        "poster": "intro-media/spider.jpg?v=62831f7717",
+        "outcome": "failure",
+        "sublabel": "Physics execution"
+      },
+      {
+        "label": "HuMoTAR",
+        "src": "dynamics-showcase-media/omomo/sub10_clothesstand_002.mp4?v=430d6c797d",
+        "poster": "assets/showcase/sub10_clothesstand_002.jpg",
+        "outcome": "success",
+        "sublabel": "Physics execution"
+      }
+    ],
+    "caption": "Fig. 2. Clothes-stand transport: kinematic reference and simulated executions."
+  },
+  "discussion-plate": {
+    "label": "Swirl a plate",
+    "views": [
+      {
+        "label": "Human reference",
+        "src": "intro-media/plate-human.mp4?v=1ce87eb92b",
+        "poster": "intro-media/plate-human.jpg"
+      },
+      {
+        "label": "HuMoTAR",
+        "src": "intro-media/plate-robot.mp4?v=c85e205f9b",
+        "poster": "intro-media/plate-robot.jpg"
+      }
+    ],
+    "caption": "Fig. 12. Plate swirling: human demonstration and incomplete HuMoTAR execution."
+  },
+  "intro-human-demonstrations": {
+    "label": "Human demonstrations and humanoid references",
+    "layout": "four-way",
+    "views": [
+      {
+        "label": "Carry and place a chair",
+        "src": "source-human-media/omomo/sub15_woodchair_047.mp4?v=dd7a3f7910",
+        "poster": "assets/source-humans/sub15_woodchair_047-454ce8c120.jpg",
+        "sublabel": "Human"
+      },
+      {
+        "label": "Carry and place a chair",
+        "src": "intro-media/chair.mp4?v=be4d8e70e9",
+        "poster": "intro-media/chair.jpg",
+        "sublabel": "Humanoid"
+      },
+      {
+        "label": "Move a clothes stand",
+        "src": "source-human-media/omomo/sub10_clothesstand_002.mp4?v=7d7b8e30aa",
+        "poster": "assets/source-humans/sub10_clothesstand_002-4fbe6f93d1.jpg",
+        "sublabel": "Human"
+      },
+      {
+        "label": "Move a clothes stand",
+        "src": "intro-media/stand-kinematic.mp4",
+        "poster": "intro-media/stand-kinematic.jpg",
+        "sublabel": "Humanoid"
+      }
+    ],
+    "caption": "Human demonstrations paired with HOI-Retarget kinematic references."
+  }
+}

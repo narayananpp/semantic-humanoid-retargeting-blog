@@ -1,0 +1,52 @@
+{
+  "task": "examining_cutting_board-141",
+  "robot_configuration": "Codex, 2 hours",
+  "mean_add_cm": 3.96145974077858,
+  "position_error_cm": 3.870625752869626,
+  "orientation_error_deg": 4.011421711972188,
+  "semantic_judgment": "PASS",
+  "alignment": "Complete monotone object-path alignment, including translation and rotation; no fitted spatial transform. Both endpoints included. Video clocks show original recording times.",
+  "human_object_reference": "Original target trajectory scaled for G1",
+  "plot": "3D object-center paths; purple human reference, teal physical robot execution.",
+  "render_resolution": [
+    1920,
+    1080
+  ],
+  "render_fps": 24,
+  "rendering": "Blender Cycles, 48 samples, OptiX denoising. Direct mesh renders of saved motions, not upscaled source videos.",
+  "human_pose_registration": "At each human timestamp, translate the entire human mesh by fixed target object position minus original human object position. Human joint poses, rotations and dimensions remain unchanged. Registration does not use the robot execution.",
+  "panels": [
+    "Full-body human and humanoid overlay",
+    "Grasp and hand placement close-up",
+    "3D object-center paths"
+  ],
+  "source_human_sha256": "373942a54094900462c54ab1b95636f49b1678c16a0f018f67a144529e2deb21",
+  "source_motion_sha256": "270ecb71023b5574fbc0e74d682a305f6ac4e04a28a256608d6a92cbb2305444",
+  "source_scene_sha256": "126b5aade5c938806f89f7321ba9ac450d458afa2e4220547a64c1b01241d811",
+  "pose_geometry_validation": {
+    "geometry_frame_max_position_residual_m": 2.220446049250313e-16,
+    "geometry_frame_max_rotation_residual_rad": 5.625282158101942e-15,
+    "timing_includes_initial_and_final": true,
+    "uses_saved_physics_rollout": true
+  },
+  "aligned_takeaway_pair": {
+    "resolution": [
+      1440,
+      1080
+    ],
+    "fps": 24,
+    "duration_s": 24,
+    "rendering": "Blender Cycles, 48 samples, OptiX denoising. Separate direct renders with the same camera and framing.",
+    "human_motion": "Original recorded human mesh poses and object poses, in the source coordinate frame.",
+    "robot_motion": "Original saved physics rollout.",
+    "timing": "Both clips use the same 576-frame monotone object-path alignment as the overlay. Neither uses a fixed 2x speed multiplier.",
+    "playback": "Linked play, pause, seeking, speed and looping."
+  },
+  "background": {
+    "color": "#fff4cc",
+    "rendering": "Transparent Blender world and shadow-catching floor composited onto the takeaway background. The table remains visible.",
+    "unchanged": "Recorded motion, alignment, cameras, geometry, object-path data and scores.",
+    "video_sha256": "b007c5291983ab7dfa304971ca1cc1ad0a3d43d69ad52f357f59479dd1c03241",
+    "poster_sha256": "7255b0392a969c6b21ab61bc917322a44d6b7fb9c540ae4baa7495784cc49376"
+  }
+}
